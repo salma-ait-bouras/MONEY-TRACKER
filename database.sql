@@ -61,12 +61,12 @@ INSERT INTO transactions (amount, description, type, transaction_date, category_
 (320.00, 'Holiday gifts', 'expense', '2026-12-14', 6),
 (70.00, 'Dentist', 'expense', '2026-12-09', 7);
 
--- UPDATE transactions
--- SET amount = 475.00, description = 'Groceries (corrected amount)'
--- WHERE id = 3;
+UPDATE transactions
+SET amount = 475.00, description = 'Groceries (corrected amount)'
+WHERE id = 3;
 
--- DELETE FROM transactions
--- WHERE id = 7;
+DELETE FROM transactions
+WHERE id = 7;
 
 -- SELECT * FROM transactions;
 -- SELECT * FROM transactions

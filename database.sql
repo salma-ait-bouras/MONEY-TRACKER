@@ -101,52 +101,52 @@ LIMIT 10;
 
 
 
--- SELECT SUM(amount) AS total_income
--- FROM transactions
--- WHERE type = 'income';
+SELECT SUM(amount) AS total_income
+FROM transactions
+WHERE type = 'income';
 
--- SELECT SUM(amount) AS total_expense
--- FROM transactions
--- WHERE type = 'expense';
+SELECT SUM(amount) AS total_expense
+FROM transactions
+WHERE type = 'expense';
 
--- SELECT
---   SUM(CASE WHEN type = 'income' THEN amount ELSE 0 END)
---   - SUM(CASE WHEN type = 'expense' THEN amount ELSE 0 END) AS balance
--- FROM transactions;
+SELECT
+  SUM(CASE WHEN type = 'income' THEN amount ELSE 0 END)
+  - SUM(CASE WHEN type = 'expense' THEN amount ELSE 0 END) AS balance
+FROM transactions;
 
--- SELECT COUNT(*) AS total_transactions
--- FROM transactions;
+SELECT COUNT(*) AS total_transactions
+FROM transactions;
 
--- SELECT AVG(amount) AS average_expense 
--- FROM transactions
--- WHERE type = 'expense';
+SELECT AVG(amount) AS average_expense 
+FROM transactions
+WHERE type = 'expense';
 
--- SELECT MAX(amount) AS max_expense
--- FROM transactions
--- WHERE type = 'expense';  
+SELECT MAX(amount) AS max_expense
+FROM transactions
+WHERE type = 'expense';  
 
--- -- SELECT * FROM transactions
--- -- WHERE type = 'expense'
--- -- ORDER BY amount DESC
--- -- LIMIT 1;
-
--- SELECT MIN(amount) AS min_expense
--- FROM transactions
--- WHERE type = 'expense';
-
--- -- SELECT * FROM transactions
--- -- WHERE type = 'expense'
--- -- ORDER BY amount ASC
--- -- LIMIT 1;
-
--- SELECT SUM(amount) AS total_expense_november
--- FROM transactions
+-- SELECT * FROM transactions
 -- WHERE type = 'expense'
---   AND MONTH(transaction_date) = 11
---   AND YEAR(transaction_date) = 2026;
+-- ORDER BY amount DESC
+-- LIMIT 1;
 
--- SELECT SUM(amount) AS total_income_november
--- FROM transactions
--- WHERE type = 'income'
---   AND MONTH(transaction_date) = 11
---   AND YEAR(transaction_date) = 2026;
+SELECT MIN(amount) AS min_expense
+FROM transactions
+WHERE type = 'expense';
+
+-- SELECT * FROM transactions
+-- WHERE type = 'expense'
+-- ORDER BY amount ASC
+-- LIMIT 1;
+
+SELECT SUM(amount) AS total_expense_november
+FROM transactions
+WHERE type = 'expense'
+  AND MONTH(transaction_date) = 11
+  AND YEAR(transaction_date) = 2026;
+
+SELECT SUM(amount) AS total_income_november
+FROM transactions
+WHERE type = 'income'
+  AND MONTH(transaction_date) = 11
+  AND YEAR(transaction_date) = 2026;
